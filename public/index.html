@@ -224,12 +224,18 @@
     }
 
     .bottom-panel {
-      height: 60px;
+      min-height: 60px;
+      height: auto;
+      max-height: 48vh;
       background: var(--card);
       border-top: 1px solid var(--border);
       overflow-y: auto;
       flex-shrink: 0;
       z-index: 5;
+      transition: max-height 0.3s ease;
+    }
+    .bottom-panel.expanded {
+      max-height: 60vh;
     }
 
     .panel-header {
@@ -554,7 +560,7 @@
       </div>
     </div>
 
-    <div class="bottom-panel">
+    <div id="bottomPanel" class="bottom-panel">
       <div class="panel-header">
         <h2>Analysis & Trading Signals</h2>
       </div>
@@ -863,6 +869,7 @@
       resultContent.style.display = 'block';
       emptyState.style.display = 'none';
       loadingOverlay.style.display = 'none';
+      document.getElementById('bottomPanel').classList.add('expanded');
 
       const pred = data.prediction;
       const budget = data.budgetInfo;
