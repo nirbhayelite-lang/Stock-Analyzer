@@ -232,11 +232,16 @@
       overflow: hidden;
       flex-shrink: 1;
       z-index: 5;
-      transition: max-height 0.3s ease;
+      transition: max-height 0.4s ease;
     }
     .bottom-panel.expanded {
-      max-height: 45vh;
+      position: fixed;
+      inset: 0;
+      max-height: none;
+      height: 100vh;
+      width: 100vw;
       overflow-y: auto;
+      z-index: 50;
     }
 
     .panel-header {
