@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stock-analyzer-1-xycn.onrender.com/sitemap.xml

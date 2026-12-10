@@ -3,7 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stock Analyzer</title>
+<link rel="canonical" href="https://stock-analyzer-1-xycn.onrender.com/">
+<title>Stock Analyzer — Live Prices, Charts &amp; 5-Day Forecast</title>
+<meta name="description" content="Free stock analyzer with live prices, candlestick charts, technical indicators (RSI, moving averages, Bollinger Bands) and AI-powered 5-day price forecasts for NSE, BSE, US stocks and crypto. No API key required.">
+<meta name="keywords" content="stock analyzer, stock prices, NSE, BSE, share price, candlestick chart, RSI, Bollinger Bands, stock forecast, crypto prices, live market data">
+<meta name="author" content="Stock Analyzer">
+<meta property="og:title" content="Stock Analyzer — Live Prices, Charts &amp; 5-Day Forecast">
+<meta property="og:description" content="Free stock analyzer with live prices, candlestick charts, technical indicators and AI-powered 5-day price forecasts for NSE, BSE, US stocks and crypto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stock-analyzer-1-xycn.onrender.com/">
+<meta property="og:site_name" content="Stock Analyzer">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Stock Analyzer — Live Prices, Charts &amp; 5-Day Forecast">
+<meta name="twitter:description" content="Free stock analyzer with live prices, candlestick charts, technical indicators and AI-powered 5-day price forecasts.">
+<link rel="sitemap" href="https://stock-analyzer-1-xycn.onrender.com/sitemap.xml">
 <style>
   :root { color-scheme:dark; --bg:#070a12; --card:#0e131dcc; --solid:#0e131d; --ink:#e8edf6; --muted:#7d8aa3; --line:#1f2a3d; --accent:#ff7a1a; --up:#22d97a; --down:#ff4d6a; }
   * { box-sizing:border-box; }
@@ -71,7 +84,12 @@
 </head>
 <body>
 <header>
-  <h1><span class="logo">₹</span>Stock Analyzer</h1>
+  <nav aria-label="Main navigation">
+    <a href="/" style="text-decoration:none;color:inherit"><span class="logo">₹</span>Stock Analyzer</a>
+    <a href="/#search" style="margin-left:auto;text-decoration:none;color:var(--muted);font-size:12px">Search</a>
+    <a href="/#watchlist" style="margin-left:14px;text-decoration:none;color:var(--muted);font-size:12px">Watchlist</a>
+    <a href="https://stock-analyzer-1-xycn.onrender.com/sitemap.xml" style="margin-left:14px;text-decoration:none;color:var(--muted);font-size:12px">Sitemap</a>
+  </nav>
   <div class="search">
     <input id="q" type="search" placeholder="Search NSE, BSE, US stocks or crypto   ( press / )" autocomplete="off" aria-label="Search symbols">
     <div id="results" hidden></div>
